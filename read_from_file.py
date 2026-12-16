@@ -8,6 +8,5 @@ def read_from_file(file_path):
     return tasks
 
 
-if __name__ == "__main__":
-    for task in read_from_file("todo.txt"):
-        print(task)
+for task in read_from_file("todo.txt"):
+    print(task)
