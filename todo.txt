@@ -1,0 +1,4 @@
+Tee tass teed.
+Kasta taimi.
+Sööda kassi.
+Kirjuta üks rida Pythoni koodi.
